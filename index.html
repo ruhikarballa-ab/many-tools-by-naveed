@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Many Tools In One Place – 107+ Free Online Tools by Naveed Ahmed</title>
+    <meta
+      name="description"
+      content="Everything you need in one place. Use 107+ fast, free, browser-based online tools for calculators, PDFs, images, text, QR codes, units, developers, and students."
+    />
+    <meta name="author" content="Naveed Ahmed" />
+    <meta name="robots" content="index, follow" />
+    <meta name="theme-color" content="#070D1A" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Many Tools In One Place" />
+    <meta property="og:title" content="Many Tools In One Place – 107+ Free Online Tools" />
+    <meta
+      property="og:description"
+      content="Everything you need in one place. Fast, privacy-first calculators, PDF tools, image editors, QR generators, unit converters, and developer utilities by Naveed Ahmed."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Many Tools In One Place – 107+ Free Online Tools" />
+    <meta
+      name="twitter:description"
+      content="Use 107+ free, instant browser-based online tools built by Naveed Ahmed. Zero sign-up, zero uploads."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <script type="application/ld+json" id="ld-json-schema">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "Many Tools In One Place",
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "All",
+        "description": "107+ fast, free, browser-based online tools by Naveed Ahmed. Everything You Need. One Place.",
+        "author": {
+          "@type": "Person",
+          "name": "Naveed Ahmed"
+        },
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      }
+    </script>
+    <script>
+      (function () {
+        try {
+          var savedTheme = localStorage.getItem('mtiop_theme');
+          if (savedTheme === 'light') {
+            document.documentElement.classList.remove('dark');
+          } else {
+            document.documentElement.classList.add('dark');
+          }
+        } catch (e) {}
+        // Restore GitHub Pages SPA redirect path if present
+        try {
+          var redirect = sessionStorage.getItem('mtiop_gh_redirect');
+          if (redirect) {
+            sessionStorage.removeItem('mtiop_gh_redirect');
+            if (redirect !== window.location.pathname + window.location.search + window.location.hash) {
+              window.history.replaceState(null, '', redirect);
+            }
+          }
+          var l = window.location;
+          if (l.search && l.search.indexOf('?p=') === 0) {
+            var decoded = l.search.slice(3).replace(/~and~/g, '&');
+            window.history.replaceState(null, '', decoded + l.hash);
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-slate-50 text-slate-900 dark:bg-[#070D1A] dark:text-slate-100 antialiased selection:bg-blue-500/30 selection:text-blue-900 dark:selection:text-blue-100">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
